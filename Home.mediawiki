@@ -20,6 +20,8 @@ The [[Sparse Variational Pooler]] is loosely based off of Numenta's spatial pool
 
 == One Hot ==
 
+{{#evu:https://thumbs.gfycat.com/DazzlingFlusteredArizonaalligatorlizard-mobile.mp4}}
+
 [[One Hot]] activates individual neurons in the hidden layers so you can see what they represent. Notably, non-variational networks will tend to appear dark and cloudy, while variational ones should show more distinct features from individual neurons.
 
 == Full Internal Display ==
