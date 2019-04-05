@@ -1,0 +1,31 @@
+Welcome to the GangliPy wiki!
+
+__TOC__
+
+= Neural Networks =
+
+== Sparse Variational Pooler ==
+
+The [[Sparse Variational Pooler]] is loosely based off of Numenta's spatial pooler. It should be able to replace a fully connected layer for most problems. It currently needs to be determined if there are problems a traditional connected layer is better at.
+
+== Boosted K-Winners ==
+
+[[Boosted K-Winners]] is a precursor to [[Sparse Variational Poolers]]. It may run faster, and may be more suitable if learning is turned off, but it may learn representations were two neurons in a group mean the same thing, and it may be hard to tell which neurons those are.
+
+== K-Winners ==
+
+[[K-Winners]] is a precurser to [[Boosted K-Winners]]. This is less its own neural network, and more a function to build neural networks with.
+
+= Evaluations =
+
+== One Hot ==
+
+[[One Hot]] activates individual neurons in the hidden layers so you can see what they represent. Notably, non-variational networks will tend to appear dark and cloudy, while variational ones should show more distinct features from individual neurons.
+
+== Full Internal Display ==
+
+[[Full Internal Display]] displays the neural activations of each layer in a neural network while it runs, including hidden layers. It can be very useful, especially compared to a debugger, and may show information you wouldn't have been checking for in a graph.
+
+= Tests =
+
+Currently, no tests have been implemented. However, many desirable properties of neural networks have already been reduced to math, so they can and should be tested for.
